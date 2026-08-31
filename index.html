@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECHOM</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 3rem 1.5rem;
+    font: 16px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+    max-width: 34rem; margin-inline: auto;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  .sub { color: #6a7280; margin: 0 0 2rem; font-size: .95rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .5rem; }
+  ul { padding-left: 1.1rem; }
+  li { margin: .3rem 0; }
+  footer { margin-top: 2.5rem; font-size: .875rem; color: #6a7280; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+  <h1>ECHOM</h1>
+  <p class="sub">A personal assistant that reads and organises one person's own calendars and task lists.</p>
+
+  <h2>What it does</h2>
+  <p>
+    ECHOM is a private, self-hosted assistant run by a single individual on their own
+    machine. It connects to that person's own Google Calendar, Google Tasks and
+    Microsoft To Do accounts so they can ask questions about their schedule in plain
+    language, and add or amend entries.
+  </p>
+
+  <h2>Scope of access</h2>
+  <ul>
+    <li>Reads calendar events and task lists belonging to the account holder.</li>
+    <li>Creates and edits events and tasks on accounts the account holder has explicitly authorised for writing.</li>
+    <li>Cannot delete events, calendars or tasks &mdash; deletion is blocked in the software.</li>
+    <li>Some accounts are connected read-only and cannot be written to at all.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>
+    Nobody else. There is no sign-up, no hosted service and no shared instance. It runs
+    on one machine, for one person, using credentials that person issued to themselves.
+  </p>
+
+  <footer>
+    <a href="./privacy.html">Privacy policy</a>
+  </footer>
+</body>
+</html>
